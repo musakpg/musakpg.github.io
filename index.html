@@ -14,7 +14,7 @@
     :root{color-scheme:dark;--canvas:#09090b;--surface:#111113;--line:#27272a;--muted:#a1a1aa;--text:#fafafa;--accent:#10b981}
     *{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:5.5rem} body{margin:0;background:var(--canvas);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,sans-serif} a{color:inherit;text-decoration:none} button{font:inherit}
     .mono{font-family:'JetBrains Mono',monospace}.card{background:var(--surface);border:1px solid var(--line);position:relative;overflow:hidden}.project-card:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(340px circle at var(--mx,50%) var(--my,0%),rgba(250,250,250,.06),transparent 70%);transition:opacity .18s ease}.project-card:hover:before{opacity:1}.project-card>*{position:relative}
-    .fade{animation:enter .3s ease-out both}.fade:nth-child(2){animation-delay:35ms}.fade:nth-child(3){animation-delay:70ms}.fade:nth-child(4){animation-delay:105ms}.fade:nth-child(5){animation-delay:140ms}.fade:nth-child(6){animation-delay:175ms}@keyframes enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+    .fade{animation:enter .3s ease-out both}.fade:nth-child(2){animation-delay:35ms}.fade:nth-child(3){animation-delay:70ms}.fade:nth-child(4){animation-delay:105ms}.fade:nth-child(5){animation-delay:140ms}.fade:nth-child(6){animation-delay:175ms}.fade:nth-child(7){animation-delay:210ms}@keyframes enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
     .focus-ring:focus-visible{outline:2px solid #10b981;outline-offset:3px}.pill{border:1px solid var(--line);border-radius:999px;padding:.35rem .65rem;color:#d4d4d8;font-size:.75rem}.eyebrow{font:500 .72rem 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#a1a1aa}.section-rule{border-top:1px solid var(--line)}
     dialog{color:var(--text);background:#111113;border:1px solid var(--line);border-radius:1rem;padding:0;max-width:calc(100vw - 2rem);box-shadow:0 16px 50px rgba(0,0,0,.35)}dialog::backdrop{background:rgba(0,0,0,.68);backdrop-filter:blur(4px)}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
@@ -30,15 +30,17 @@
   <main id="top" class="mx-auto max-w-6xl px-5">
     <section class="py-20 sm:py-28">
       <div class="fade inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/60 px-3 py-2 text-xs text-zinc-300"><span class="h-2 w-2 rounded-full bg-emerald-500"></span><span>Available for a 6-month software developer internship from 1 Feb to 16 Jul 2027 · KL / Selangor</span></div>
-      <p class="eyebrow fade mt-10">Software developer · Malaysia</p>
+      <figure class="fade mt-8 h-44 w-36 overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900/60 sm:h-48 sm:w-40">
+        <img class="h-full w-full scale-125 object-cover object-[50%_28%] origin-[50%_28%]" src="./assets/musa.jpg" alt="Muhammad Musa portrait" width="606" height="1080" fetchpriority="high" onerror="this.closest('figure').hidden=true">
+      </figure>
+      <p class="eyebrow fade mt-8">Software developer · Malaysia</p>
       <h1 class="fade mt-4 max-w-4xl text-4xl font-semibold tracking-tight sm:text-6xl">Muhammad Musa<span class="text-zinc-500">.</span></h1>
       <p class="fade mt-5 max-w-3xl text-lg leading-8 text-zinc-300">Final-Year Bachelor of Information Technology (Hons) Student at UTHM (CGPA 3.59) <span class="text-zinc-500">|</span> Full-Stack Web, Android &amp; Systems Developer</p>
-      <p class="fade mt-5 max-w-3xl leading-7 text-zinc-400">I build web platforms for real teams, Android tools for everyday annoyances and fast archive software in Go. Based around Selangor and KL, near Kepong, PJ, Damansara, Gombak and Bukit Jalil.</p>
+      <p class="fade mt-5 max-w-3xl leading-7 text-zinc-400">I build web platforms for real teams, Android tools for everyday annoyances and fast archive software in Go. Based in KL / Selangor.</p>
       <div class="fade mt-8 flex flex-wrap gap-3">
         <a class="focus-ring rounded-md bg-zinc-100 px-4 py-2.5 text-sm font-medium text-zinc-950 hover:bg-white" href="https://github.com/musakpg" target="_blank" rel="noreferrer">GitHub</a>
         <a class="focus-ring rounded-md border border-zinc-700 px-4 py-2.5 text-sm hover:border-zinc-500" href="mailto:musakazhim04@gmail.com">Email</a>
         <a class="focus-ring rounded-md border border-zinc-700 px-4 py-2.5 text-sm hover:border-zinc-500" href="#linkedin" data-linkedin target="_blank" rel="noreferrer">LinkedIn</a>
-        <a class="focus-ring rounded-md border border-zinc-700 px-4 py-2.5 text-sm hover:border-zinc-500" href="./assets/Resume_Muhammad_Musa_Al-Kazhim.pdf">Download Resume (PDF)</a>
       </div>
     </section>
 
@@ -47,7 +49,9 @@
       <div class="mb-5"><h3 class="text-lg font-medium">Featured &amp; Production Systems</h3><p class="mt-1 max-w-3xl text-sm leading-6 text-zinc-400">The serious stuff: production platforms and client systems built for real operations, tight server budgets and actual end-users.</p></div>
       <div class="grid gap-5 md:grid-cols-2">
         <article class="card project-card fade rounded-xl" data-spotlight>
-          <img class="aspect-video w-full border-b border-zinc-800 object-cover" src="./assets/smartclaim.png" onerror="this.onerror=null;this.src='./assets/smartclaim.svg'" alt="SmartClaim receipt review architecture preview" width="960" height="540">
+          <button class="focus-ring block w-full cursor-zoom-in text-left" type="button" data-open-lightbox data-lightbox-title="SmartClaim Preview" aria-haspopup="dialog" aria-controls="media-lightbox">
+            <img class="aspect-video w-full border-b border-zinc-800 object-cover" src="./assets/smartclaim.png" onerror="this.onerror=null;this.src='./assets/smartclaim.svg'" alt="SmartClaim receipt review architecture preview" width="960" height="540">
+          </button>
           <div class="p-5 sm:p-6"><div class="flex flex-wrap gap-2"><span class="pill">Enterprise Web / AI</span><span class="pill">In Active Development</span></div><h4 class="mt-4 text-xl font-semibold">SmartClaim - An Automated Expense Claim Management System</h4>
             <p class="mt-3 text-sm leading-6 text-zinc-400">A final-year project for Aero Art Sdn Bhd that moves staff expense claims, mileage checks and finance approvals online.</p>
             <div class="mt-4 flex flex-wrap gap-2 text-xs text-zinc-400"><span class="pill">Laravel</span><span class="pill">PHP</span><span class="pill">Blade</span><span class="pill">Tailwind CSS</span><span class="pill">Alpine.js</span><span class="pill">TiDB Cloud</span><span class="pill">Google Cloud Vision</span><span class="pill">Google Maps API</span></div>
@@ -55,7 +59,9 @@
           </div>
         </article>
         <article class="card project-card fade rounded-xl" data-spotlight>
-          <img class="aspect-video w-full border-b border-zinc-800 object-cover" src="./assets/nasqsolution.png" onerror="this.onerror=null;this.src='./assets/nasq.svg'" alt="Nasq Solution academy portal preview" width="960" height="540">
+          <button class="focus-ring block w-full cursor-zoom-in text-left" type="button" data-open-lightbox data-lightbox-title="Nasq Solution Preview" aria-haspopup="dialog" aria-controls="media-lightbox">
+            <img class="aspect-video w-full border-b border-zinc-800 object-cover" src="./assets/nasqsolution.png" onerror="this.onerror=null;this.src='./assets/nasq.svg'" alt="Nasq Solution academy portal preview" width="960" height="540">
+          </button>
           <div class="p-5 sm:p-6"><div class="flex flex-wrap gap-2"><span class="pill">Production Web</span><span class="pill">Laravel 11/12</span></div><h4 class="mt-4 text-xl font-semibold">Nasq Solution - Islamic Academy Management, FPX Billing &amp; Digital E-Rekod CMS</h4>
             <p class="mt-3 text-sm leading-6 text-zinc-400">A bilingual academy portal and backoffice for Akademi Al-Quran Nasq. It handles student intake with 15-minute seat holds, family checkout through ToyyibPay FPX, signed receipts and digital Iqra’ and 30-Juz progress records.</p>
             <div class="mt-4 flex flex-wrap gap-2 text-xs text-zinc-400"><span class="pill">PHP 8.3</span><span class="pill">Laravel 11/12</span><span class="pill">Tailwind CSS v4</span><span class="pill">Alpine.js</span><span class="pill">TiDB Serverless</span><span class="pill">Docker</span><span class="pill">ToyyibPay FPX</span><span class="pill">Cloudinary</span></div>
@@ -66,18 +72,22 @@
       <div class="mt-14 mb-5"><h3 class="text-lg font-medium">Personal Labs, Systems &amp; Android Utilities</h3><p class="mt-1 max-w-3xl text-sm leading-6 text-zinc-400">Outside of client work and classes, I spend a lot of time tinkering with new stacks, low-level APIs and weird ideas. Most of these started as tools to fix my own daily annoyances.</p></div>
       <div class="grid gap-4 md:grid-cols-2">
         <article class="card project-card rounded-xl p-5 sm:p-6" data-spotlight>
-          <img class="aspect-video w-full rounded-lg border border-zinc-800 object-cover" src="./assets/directcrate.png" onerror="this.onerror=null;this.src='./assets/directcrate.svg'" alt="DirectCrate archive streaming desktop preview" width="960" height="540">
+          <button class="focus-ring block w-full cursor-zoom-in rounded-lg text-left" type="button" data-open-lightbox data-lightbox-title="DirectCrate Preview" aria-haspopup="dialog" aria-controls="media-lightbox">
+            <img class="aspect-video w-full rounded-lg border border-zinc-800 object-cover" src="./assets/directcrate.png" onerror="this.onerror=null;this.src='./assets/directcrate.svg'" alt="DirectCrate archive streaming desktop preview" width="960" height="540">
+          </button>
           <div class="mt-5 flex flex-wrap gap-2"><span class="pill">Systems / Go</span><span class="pill">Cross-Platform</span></div>
           <h4 class="mt-4 text-lg font-semibold">DirectCrate (v1.1.0) - Zero-Temp-File Remote Archive Streaming &amp; Extraction Engine</h4>
           <p class="mt-3 text-sm leading-6 text-zinc-400">A Go tool that streams RAR5, ZIP, 7Z, TAR and ZSTD archives from a URL straight to disk. It works across Linux, Windows and Android without saving a temporary archive first.</p>
-          <p class="mt-3 text-xs leading-5 text-zinc-500">Benchmarked at about 8 to 9 times single-socket speed on a 119.66 GB RAR5 archive, using about 250 MB RAM. Passes go test -race ./....</p>
           <a class="focus-ring mt-5 inline-block text-sm text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:decoration-white" href="https://github.com/musakpg/directcrate" target="_blank" rel="noreferrer">GitHub</a>
           <div class="mt-4 flex flex-wrap gap-2 text-xs text-zinc-400"><span class="pill">Go</span><span class="pill">HTTP range requests</span><span class="pill">Android wrapper</span></div>
         </article>
         <article class="card project-card rounded-xl p-5 sm:p-6" data-spotlight>
           <div class="relative overflow-hidden rounded-lg border border-zinc-800 bg-black">
-            <video id="rentak-preview" class="aspect-video w-full object-cover" src="./assets/rentak_20261209_075128.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Rentak kinetic lyric video preview"></video>
-            <button id="rentak-sound-toggle" class="focus-ring absolute bottom-3 right-3 rounded-md border border-white/20 bg-black/70 px-3 py-1.5 text-xs text-white backdrop-blur" type="button" aria-pressed="false">Unmute</button>
+            <video id="rentak-preview" class="aspect-video w-full cursor-zoom-in object-cover" src="./assets/rentak_20261209_075128.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Rentak kinetic lyric video preview"></video>
+            <div class="absolute bottom-3 right-3 flex items-center gap-2">
+              <button id="rentak-expand" class="focus-ring rounded-md border border-white/20 bg-black/70 px-3 py-1.5 text-xs text-white backdrop-blur hover:border-white/40" type="button" aria-haspopup="dialog" aria-controls="media-lightbox">Expand</button>
+              <button id="rentak-sound-toggle" class="focus-ring rounded-md border border-white/20 bg-black/70 px-3 py-1.5 text-xs text-white backdrop-blur hover:border-white/40" type="button" aria-pressed="false">Unmute</button>
+            </div>
           </div>
           <div class="mt-5 flex flex-wrap gap-2"><span class="pill">Android / Kotlin</span><span class="pill">1080p 60fps</span></div>
           <h4 class="mt-4 text-lg font-semibold">Rentak (com.kazh.rentak) - Standalone On-Device Android Kinetic Lyric Video Studio</h4>
@@ -85,7 +95,7 @@
           <div class="mt-4 flex flex-wrap gap-2 text-xs text-zinc-400"><span class="pill">Kotlin</span><span class="pill">Jetpack Compose</span><span class="pill">Room DB</span><span class="pill">MediaCodec</span><span class="pill">CSS 3D</span><span class="pill">Groq Whisper</span></div>
         </article>
         <article class="card project-card rounded-xl p-5 sm:p-6" data-spotlight>
-          <div class="mx-auto max-w-[15rem] overflow-hidden rounded-[1.25rem] border border-zinc-700 bg-black shadow-lg"><img class="block aspect-[9/20] w-full object-cover object-top" src="./assets/kazhgamefocus.jpg" alt="Kazh Game Focus app screen showing paused apps, system debloater and gameplay controls" width="1080" height="2400" loading="lazy"></div>
+          <div class="mx-auto max-w-[15rem] overflow-hidden rounded-[1.25rem] border border-zinc-700 bg-black shadow-lg"><button class="focus-ring block w-full cursor-zoom-in text-left" type="button" data-open-lightbox data-lightbox-title="Kazh Game Focus Preview" aria-haspopup="dialog" aria-controls="media-lightbox"><img class="block aspect-[9/20] w-full object-cover object-top" src="./assets/kazhgamefocus.jpg" alt="Kazh Game Focus app screen showing paused apps, system debloater and gameplay controls" width="1080" height="2400" loading="lazy"></button></div>
           <div class="mt-5 flex flex-wrap gap-2"><span class="pill">Android / Shizuku</span><span class="pill">Android 10-16</span></div>
           <h4 class="mt-4 text-lg font-semibold">Kazh Game Focus (v1.4.0) - Non-Root Android Game Focus &amp; Thermal Utility</h4>
           <p class="mt-3 text-sm leading-6 text-zinc-400">A Shizuku-powered utility for pausing apps, trimming system packages and setting per-game display limits without root.</p>
@@ -95,14 +105,14 @@
         </article>
         <article class="card project-card rounded-xl p-5 sm:p-6" data-spotlight>
           <div class="grid grid-cols-2 items-start gap-3">
-            <figure class="overflow-hidden rounded-xl border border-zinc-700 bg-black"><img class="block aspect-[9/20] w-full object-cover object-top" src="./assets/careerdeck.jpg" alt="CareerDeck Smart Inbox showing internship application counts and follow-up tools" width="1080" height="2400" loading="lazy"><figcaption class="border-t border-zinc-800 px-2 py-2 text-center text-xs text-zinc-400">CareerDeck</figcaption></figure>
-            <figure class="overflow-hidden rounded-xl border border-zinc-700 bg-black"><img class="block aspect-[9/20] w-full object-cover object-top" src="./assets/musahub.jpg" alt="Musa Hub device dashboard showing battery, temperature, parking and quick controls" width="1080" height="2400" loading="lazy"><figcaption class="border-t border-zinc-800 px-2 py-2 text-center text-xs text-zinc-400">Musa Hub</figcaption></figure>
+            <figure class="overflow-hidden rounded-xl border border-zinc-700 bg-black"><button class="focus-ring block w-full cursor-zoom-in text-left" type="button" data-open-lightbox data-lightbox-title="CareerDeck Smart Inbox" aria-haspopup="dialog" aria-controls="media-lightbox"><img class="block aspect-[9/20] w-full object-cover object-top" src="./assets/careerdeck.jpg" alt="CareerDeck Smart Inbox showing internship application counts and follow-up tools" width="1080" height="2400" loading="lazy"></button><figcaption class="border-t border-zinc-800 px-2 py-2 text-center text-xs text-zinc-400">CareerDeck</figcaption></figure>
+            <figure class="overflow-hidden rounded-xl border border-zinc-700 bg-black"><button class="focus-ring block w-full cursor-zoom-in text-left" type="button" data-open-lightbox data-lightbox-title="Musa Hub Dashboard" aria-haspopup="dialog" aria-controls="media-lightbox"><img class="block aspect-[9/20] w-full object-cover object-top" src="./assets/musahub.jpg" alt="Musa Hub device dashboard showing battery, temperature, parking and quick controls" width="1080" height="2400" loading="lazy"></button><figcaption class="border-t border-zinc-800 px-2 py-2 text-center text-xs text-zinc-400">Musa Hub</figcaption></figure>
           </div>
           <div class="mt-5 flex flex-wrap gap-2"><span class="pill">Android Utilities</span><span class="pill">Personal Tools</span></div>
           <h4 class="mt-4 text-lg font-semibold">CareerDeck &amp; Musa Hub - Personal Workflow &amp; Device Automation APKs</h4>
           <p class="mt-3 text-sm leading-6 text-zinc-400">Two Android tools shaped around daily routines: an internship inbox and a device-control dashboard.</p>
           <div class="mt-4 space-y-4 text-sm leading-6 text-zinc-400">
-            <p><span class="font-medium text-zinc-200">CareerDeck Smart Inbox:</span> A local-first tracker for opportunities within 25 km. The screen shows 50 Active applications, 31 Reply Needed and 7 Interviews, with Paste HR Message, Import Chat, Sync Gmail and one-tap follow-up cards.</p>
+            <p><span class="font-medium text-zinc-200">CareerDeck Smart Inbox:</span> A local-first tracker for opportunities within 25 km. Tracks internship applications locally, parses pasted HR messages from WhatsApp or email, and flags pending follow-ups.</p>
             <p><span class="font-medium text-zinc-200">Musa Hub:</span> A device dashboard with live battery and thermal readings (40.3 °C), screen-orientation locks and a parking locator labeled Lokasi Parkir with Navigate Back. Quick controls include MAE Safe, Mod Caffeine, Extra Dim and Touch Freeze, with a Cash Flow tab.</p>
           </div>
           <div class="mt-4 flex flex-wrap gap-2 text-xs text-zinc-400"><span class="pill">Kotlin</span><span class="pill">Android SDK</span><span class="pill">Room DB</span><span class="pill">Wireless ADB</span></div>
@@ -111,10 +121,10 @@
     </section>
 
     <section id="skills" class="section-rule py-16 sm:py-20"><p class="eyebrow">Tools I work with</p><h2 class="mt-3 text-3xl font-semibold tracking-tight">Tools &amp; Stack</h2><p class="mt-3 max-w-3xl text-sm leading-6 text-zinc-400">I do not stick to just one ecosystem. Depending on what a problem needs, I jump between web backends, native Android and systems programming, always picking up whatever new tool gets the job done faster.</p><div class="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-      <article class="card rounded-xl p-5"><h3 class="font-medium">Backend &amp; Systems</h3><p class="mt-3 text-sm leading-6 text-zinc-400">Go, PHP 8.3, Laravel 11/12, REST APIs, multithreading / concurrency, Shell IPC</p></article>
-      <article class="card rounded-xl p-5"><h3 class="font-medium">Mobile &amp; Frontend</h3><p class="mt-3 text-sm leading-6 text-zinc-400">Kotlin, Jetpack Compose, Flutter, Tailwind CSS v4, Alpine.js, HTML5 / CSS 3D</p></article>
-      <article class="card rounded-xl p-5"><h3 class="font-medium">Cloud &amp; AI Integrations</h3><p class="mt-3 text-sm leading-6 text-zinc-400">Google Cloud Vision OCR and Maps API, Groq Whisper and Llama 3.3, Cloudflare Workers AI, Cloudinary, ToyyibPay FPX</p></article>
-      <article class="card rounded-xl p-5"><h3 class="font-medium">Databases, DevOps &amp; Testing</h3><p class="mt-3 text-sm leading-6 text-zinc-400">TiDB Serverless (MySQL), SQLite, Room DB, Docker (Alpine), Nginx, Linux, PHPUnit and Go race testing</p></article>
+      <article class="card rounded-xl p-5"><h3 class="font-medium">Backend &amp; Systems</h3><p class="mt-3 text-sm leading-6 text-zinc-400">Go, PHP 8.3, Laravel 11/12, REST APIs</p></article>
+      <article class="card rounded-xl p-5"><h3 class="font-medium">Mobile &amp; Frontend</h3><p class="mt-3 text-sm leading-6 text-zinc-400">Kotlin, Jetpack Compose, Flutter, Tailwind CSS, Alpine.js</p></article>
+      <article class="card rounded-xl p-5"><h3 class="font-medium">Cloud &amp; APIs</h3><p class="mt-3 text-sm leading-6 text-zinc-400">Google Cloud Vision OCR, Google Maps API, Groq Whisper &amp; LLM APIs, ToyyibPay FPX, Cloudinary</p></article>
+      <article class="card rounded-xl p-5"><h3 class="font-medium">Databases &amp; Deployment</h3><p class="mt-3 text-sm leading-6 text-zinc-400">MySQL (TiDB), SQLite, Room DB, Docker, Nginx, Linux</p></article>
     </div></section>
 
     <section id="contact" class="section-rule py-10"><div class="flex flex-col justify-between gap-5 rounded-xl border border-zinc-800 bg-zinc-900/30 p-5 sm:flex-row sm:items-center sm:px-6"><div><p class="eyebrow">Get in Touch</p><h2 class="mt-2 text-xl font-semibold">Get in Touch</h2><p class="mt-2 max-w-2xl text-sm leading-6 text-zinc-400">Looking for a software dev intern starting Feb 2027? Want to talk about Go, Laravel or Android modding? Drop an email or connect on LinkedIn.</p></div><div class="flex flex-wrap gap-3"><a class="focus-ring rounded-md bg-zinc-100 px-4 py-2.5 text-sm font-medium text-zinc-950" href="mailto:musakazhim04@gmail.com">Send Email</a><a class="focus-ring rounded-md border border-zinc-700 px-4 py-2.5 text-sm" href="#linkedin" data-linkedin target="_blank" rel="noreferrer">Connect on LinkedIn</a></div></div><p id="linkedin-status" class="sr-only" aria-live="polite"></p></section>
@@ -124,12 +134,99 @@
   <dialog id="contact-dialog" aria-labelledby="contact-title"><div class="w-[min(27rem,calc(100vw-2rem))] p-6"><div class="flex items-start justify-between gap-4"><div><p class="eyebrow">Contact</p><h2 id="contact-title" class="mt-2 text-xl font-semibold">Let’s connect</h2></div><button class="focus-ring rounded p-1 text-zinc-400 hover:text-white" type="button" data-close-dialog aria-label="Close contact dialog">×</button></div><p class="mt-2 text-sm text-zinc-400">Choose a channel that works for you.</p><div class="mt-6 grid gap-3"><div class="flex items-center justify-between gap-3 rounded-lg border border-zinc-800 p-3"><div><p class="text-xs text-zinc-500">Email</p><a class="focus-ring rounded text-sm hover:underline" href="mailto:musakazhim04@gmail.com">musakazhim04@gmail.com</a></div><button class="focus-ring shrink-0 rounded-md border border-zinc-700 px-3 py-2 text-xs hover:border-zinc-500" type="button" id="copy-email">Copy Email</button></div><a class="focus-ring rounded-lg border border-zinc-800 p-3 text-sm hover:border-zinc-600" href="mailto:musakazhim04@gmail.com">Send Email ↗</a><a class="focus-ring rounded-lg border border-zinc-800 p-3 text-sm hover:border-zinc-600" href="#linkedin" data-linkedin target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a></div><p id="copy-status" class="mt-3 min-h-5 text-xs text-emerald-400" aria-live="polite"></p></div></dialog>
   <dialog id="smartclaim-details" aria-labelledby="smartclaim-title"><div class="w-[min(38rem,calc(100vw-2rem))] p-6"><div class="flex items-start justify-between gap-4"><div><p class="eyebrow">SmartClaim</p><h2 id="smartclaim-title" class="mt-2 text-xl font-semibold">Architecture &amp; Benchmarks</h2></div><button class="focus-ring rounded p-1 text-zinc-400 hover:text-white" type="button" data-close-dialog aria-label="Close details">×</button></div><ul class="mt-5 space-y-3 text-sm leading-6 text-zinc-300"><li>Automated receipt data extraction with Google Cloud Vision OCR.</li><li>Route mileage calculation through Google Maps API.</li><li>SHA-256 duplicate receipt detection and private storage access controls.</li><li>Multi-role approval workflows for finance review.</li></ul></div></dialog>
   <dialog id="nasq-details" aria-labelledby="nasq-title"><div class="w-[min(38rem,calc(100vw-2rem))] p-6"><div class="flex items-start justify-between gap-4"><div><p class="eyebrow">Nasq Solution</p><h2 id="nasq-title" class="mt-2 text-xl font-semibold">Architecture &amp; Benchmarks</h2></div><button class="focus-ring rounded p-1 text-zinc-400 hover:text-white" type="button" data-close-dialog aria-label="Close details">×</button></div><ul class="mt-5 space-y-3 text-sm leading-6 text-zinc-300"><li>Hardened for a strict 512MB RAM Alpine Docker container, with an ondemand PHP-FPM pool and an Nginx FastCGI HTTPS proxy. It also uses a zero-database /ping keepalive.</li><li>TiDB Serverless MySQL with pessimistic row locking using lockForUpdate.</li><li>Three-tier resilient AI assistant: Groq llama-3.3-70b, Cloudflare Workers AI, then offline glossary fallback.</li><li>155 automated PHPUnit tests and 1,124 assertions.</li><li>HMAC-SHA256 signed digital receipts and a multi-step FPX checkout workflow.</li></ul></div></dialog>
+  <dialog id="media-lightbox" aria-labelledby="lightbox-caption"><div class="w-[min(64rem,calc(100vw-2rem))] p-4 sm:p-5"><div class="mb-3 flex items-center justify-between gap-4"><h2 id="lightbox-caption" class="text-sm font-medium text-zinc-200">Preview</h2><button class="focus-ring rounded p-1 text-zinc-400 hover:text-white" type="button" data-close-dialog aria-label="Close fullscreen preview">×</button></div><div class="flex items-center justify-center"><img id="lightbox-image" class="hidden max-h-[82vh] w-auto max-w-full rounded-lg border border-zinc-800 object-contain" alt=""><video id="lightbox-video" class="hidden max-h-[82vh] w-auto max-w-full rounded-lg border border-zinc-800 bg-black" controls playsinline loop></video></div></div></dialog>
   <script>
     (()=>{
       const dialogs=[...document.querySelectorAll('dialog')];
       const rentakVideo=document.querySelector('#rentak-preview');
       const rentakSoundToggle=document.querySelector('#rentak-sound-toggle');
-      rentakSoundToggle.addEventListener('click',()=>{rentakVideo.muted=!rentakVideo.muted;rentakSoundToggle.textContent=rentakVideo.muted?'Unmute':'Mute';rentakSoundToggle.setAttribute('aria-pressed',String(!rentakVideo.muted))});
+      const rentakExpand=document.querySelector('#rentak-expand');
+      const mediaLightbox=document.querySelector('#media-lightbox');
+      const lightboxCaption=document.querySelector('#lightbox-caption');
+      const lightboxImage=document.querySelector('#lightbox-image');
+      const lightboxVideo=document.querySelector('#lightbox-video');
+      let userWantsAudio=false;
+      let rentakInView=false;
+      let lightboxMode='image';
+
+      const syncRentakAudio=()=>{
+        const videoModalOpen=mediaLightbox.open&&lightboxMode==='video';
+        const shouldUnmute=userWantsAudio&&rentakInView&&!document.hidden&&!videoModalOpen;
+        rentakVideo.muted=!shouldUnmute;
+        rentakSoundToggle.textContent=shouldUnmute?'Mute':'Unmute';
+        rentakSoundToggle.setAttribute('aria-pressed',String(shouldUnmute));
+      };
+
+      rentakSoundToggle.addEventListener('click',event=>{
+        event.stopPropagation();
+        userWantsAudio=rentakVideo.muted;
+        syncRentakAudio();
+      });
+
+      const rentakObserver=new IntersectionObserver(entries=>{
+        rentakInView=entries[0].isIntersecting;
+        if(!rentakInView){
+          rentakVideo.muted=true;
+        }else if(userWantsAudio&&!document.hidden&&!(mediaLightbox.open&&lightboxMode==='video')){
+          rentakVideo.muted=false;
+        }
+        syncRentakAudio();
+      },{threshold:0.4});
+      rentakObserver.observe(rentakVideo);
+
+      document.addEventListener('visibilitychange',()=>{
+        if(document.hidden){
+          rentakVideo.muted=true;
+          if(lightboxMode==='video')lightboxVideo.muted=true;
+        }
+        syncRentakAudio();
+      });
+
+      const openImageLightbox=(src,alt,title)=>{
+        lightboxMode='image';
+        lightboxVideo.pause();
+        lightboxVideo.classList.add('hidden');
+        lightboxImage.src=src;
+        lightboxImage.alt=alt||'';
+        lightboxImage.classList.remove('hidden');
+        lightboxCaption.textContent=title||alt||'Preview';
+        mediaLightbox.showModal();
+      };
+
+      const openRentakLightbox=()=>{
+        lightboxMode='video';
+        lightboxImage.classList.add('hidden');
+        const videoSrc=rentakVideo.currentSrc||rentakVideo.getAttribute('src');
+        if(lightboxVideo.getAttribute('src')!==videoSrc)lightboxVideo.setAttribute('src',videoSrc);
+        lightboxVideo.currentTime=rentakVideo.currentTime||0;
+        lightboxVideo.muted=!userWantsAudio;
+        lightboxVideo.classList.remove('hidden');
+        lightboxCaption.textContent='Rentak Demo Video';
+        rentakVideo.pause();
+        rentakVideo.muted=true;
+        mediaLightbox.showModal();
+        lightboxVideo.play().catch(()=>{});
+        syncRentakAudio();
+      };
+
+      mediaLightbox.addEventListener('close',()=>{
+        if(lightboxMode==='video'){
+          userWantsAudio=!lightboxVideo.muted;
+          rentakVideo.currentTime=lightboxVideo.currentTime||rentakVideo.currentTime;
+          lightboxVideo.pause();
+          rentakVideo.play().catch(()=>{});
+          syncRentakAudio();
+        }
+      });
+
+      document.querySelectorAll('[data-open-lightbox]').forEach(trigger=>trigger.addEventListener('click',()=>{
+        const img=trigger.querySelector('img');
+        if(!img)return;
+        openImageLightbox(img.currentSrc||img.getAttribute('src'),img.alt,trigger.dataset.lightboxTitle);
+      }));
+
+      rentakVideo.addEventListener('click',openRentakLightbox);
+      rentakExpand.addEventListener('click',event=>{event.stopPropagation();openRentakLightbox()});
       document.querySelectorAll('[data-open-contact]').forEach(button=>button.addEventListener('click',()=>document.querySelector('#contact-dialog').showModal()));
       document.querySelectorAll('[data-open-detail]').forEach(button=>button.addEventListener('click',()=>document.getElementById(button.dataset.openDetail).showModal()));
       document.querySelectorAll('[data-close-dialog]').forEach(button=>button.addEventListener('click',()=>button.closest('dialog').close()));

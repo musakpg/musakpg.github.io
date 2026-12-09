@@ -2,6 +2,8 @@
 
 **Live site:** [musakpg.github.io](https://musakpg.github.io)
 
+![Muhammad Musa, developer portfolio](assets/musa.jpg)
+
 ## Overview
 
 I am a Final-Year Bachelor of Information Technology (Hons) student at UTHM. I build full-stack web products, Android apps and systems software, from tools for daily use to platforms serving real users.
