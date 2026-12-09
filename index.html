@@ -164,7 +164,7 @@
       });
 
       const rentakObserver=new IntersectionObserver(entries=>{
-        rentakInView=entries[0].isIntersecting;
+        rentakInView=entries[0].isIntersecting&&entries[0].intersectionRatio>=0.4;
         if(!rentakInView){
           rentakVideo.muted=true;
         }else if(userWantsAudio&&!document.hidden&&!(mediaLightbox.open&&lightboxMode==='video')){
