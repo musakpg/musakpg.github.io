@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
   <title id="title">SmartClaim architecture preview</title><desc id="desc">Monochrome diagram showing receipt, OCR review, and finance approval stages.</desc>
-  <rect width="960" height="540" fill="#0d0d0f"/><path d="M0 90h960M0 450h960" stroke="#27272a"/>
-  <text x="56" y="65" fill="#a1a1aa" font-family="monospace" font-size="15" letter-spacing="3">SMARTCLAIM / CLAIM REVIEW</text>
-  <g fill="#111113" stroke="#3f3f46" stroke-width="2"><rect x="56" y="180" width="220" height="170" rx="14"/><rect x="370" y="180" width="220" height="170" rx="14"/><rect x="684" y="180" width="220" height="170" rx="14"/></g>
-  <g fill="#fafafa" font-family="Arial,sans-serif" font-size="22" font-weight="600"><text x="84" y="232">Receipt</text><text x="398" y="232">OCR &amp; checks</text><text x="712" y="232">Finance review</text></g>
-  <g fill="#a1a1aa" font-family="Arial,sans-serif" font-size="15"><text x="84" y="268">Staff expense claim</text><text x="398" y="268">Vision · SHA-256</text><text x="712" y="268">Multi-tier approval</text></g>
+  <rect width="960" height="540" fill="#ffffff"/><path d="M0 90h960M0 450h960" stroke="#e4e4e7"/>
+  <text x="56" y="65" fill="#52525b" font-family="monospace" font-size="15" letter-spacing="3">SMARTCLAIM / CLAIM REVIEW</text>
+  <g fill="#09090b" stroke="#d4d4d8" stroke-width="2"><rect x="56" y="180" width="220" height="170" rx="14"/><rect x="370" y="180" width="220" height="170" rx="14"/><rect x="684" y="180" width="220" height="170" rx="14"/></g>
+  <g fill="#09090b" font-family="Arial,sans-serif" font-size="22" font-weight="600"><text x="84" y="232">Receipt</text><text x="398" y="232">OCR &amp; checks</text><text x="712" y="232">Finance review</text></g>
+  <g fill="#52525b" font-family="Arial,sans-serif" font-size="15"><text x="84" y="268">Staff expense claim</text><text x="398" y="268">Vision · SHA-256</text><text x="712" y="268">Multi-tier approval</text></g>
   <g stroke="#10b981" stroke-width="2" fill="none"><path d="M276 265h83m-10-9 10 9-10 9M590 265h83m-10-9 10 9-10 9"/></g>
   <circle cx="78" cy="405" r="5" fill="#10b981"/><text x="96" y="410" fill="#71717a" font-family="monospace" font-size="14">CLAIMS · MILEAGE · AUDIT</text>
 </svg>

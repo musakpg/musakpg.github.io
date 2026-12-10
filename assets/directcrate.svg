@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
   <title id="title">DirectCrate archive streaming preview</title>
   <desc id="desc">A dark desktop app interface showing a remote archive stream and live transfer statistics.</desc>
-  <rect width="960" height="540" fill="#0d0d0f"/>
-  <rect x="32" y="40" width="896" height="78" rx="14" fill="#151519" stroke="#27272a"/>
-  <text x="62" y="88" fill="#fafafa" font-family="Arial,sans-serif" font-size="26" font-weight="600">DirectCrate</text>
-  <text x="60" y="165" fill="#a1a1aa" font-family="monospace" font-size="15" letter-spacing="2">REMOTE ARCHIVE STREAM</text>
-  <rect x="32" y="190" width="500" height="184" rx="14" fill="#111113" stroke="#27272a"/>
-  <text x="60" y="233" fill="#a1a1aa" font-family="Arial,sans-serif" font-size="17">Archive URL</text>
-  <rect x="60" y="250" width="440" height="54" rx="8" fill="#09090b" stroke="#3f3f46"/>
+  <rect width="960" height="540" fill="#ffffff"/>
+  <rect x="32" y="40" width="896" height="78" rx="14" fill="#09090b" stroke="#e4e4e7"/>
+  <text x="62" y="88" fill="#09090b" font-family="Arial,sans-serif" font-size="26" font-weight="600">DirectCrate</text>
+  <text x="60" y="165" fill="#52525b" font-family="monospace" font-size="15" letter-spacing="2">REMOTE ARCHIVE STREAM</text>
+  <rect x="32" y="190" width="500" height="184" rx="14" fill="#09090b" stroke="#e4e4e7"/>
+  <text x="60" y="233" fill="#52525b" font-family="Arial,sans-serif" font-size="17">Archive URL</text>
+  <rect x="60" y="250" width="440" height="54" rx="8" fill="#ffffff" stroke="#d4d4d8"/>
   <text x="78" y="284" fill="#71717a" font-family="monospace" font-size="15">https://example.com/archive.rar</text>
-  <rect x="32" y="396" width="500" height="76" rx="12" fill="#fafafa"/>
-  <text x="282" y="443" fill="#09090b" font-family="Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle">Start Unpack</text>
-  <rect x="552" y="190" width="376" height="282" rx="14" fill="#111113" stroke="#27272a"/>
-  <text x="582" y="232" fill="#a1a1aa" font-family="monospace" font-size="15" letter-spacing="2">LIVE TELEMETRY</text>
-  <text x="582" y="302" fill="#fafafa" font-family="Arial,sans-serif" font-size="46" font-weight="600">0.0 MB/s</text>
+  <rect x="32" y="396" width="500" height="76" rx="12" fill="#09090b"/>
+  <text x="282" y="443" fill="#ffffff" font-family="Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle">Start Unpack</text>
+  <rect x="552" y="190" width="376" height="282" rx="14" fill="#09090b" stroke="#e4e4e7"/>
+  <text x="582" y="232" fill="#52525b" font-family="monospace" font-size="15" letter-spacing="2">LIVE TELEMETRY</text>
+  <text x="582" y="302" fill="#09090b" font-family="Arial,sans-serif" font-size="46" font-weight="600">0.0 MB/s</text>
   <rect x="582" y="326" width="314" height="3" rx="2" fill="#10b981"/>
-  <text x="582" y="370" fill="#a1a1aa" font-family="Arial,sans-serif" font-size="16">4 streams  |  0 retries</text>
+  <text x="582" y="370" fill="#52525b" font-family="Arial,sans-serif" font-size="16">4 streams  |  0 retries</text>
   <text x="582" y="408" fill="#71717a" font-family="Arial,sans-serif" font-size="14">No temporary archive file</text>
 </svg>
